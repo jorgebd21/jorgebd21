@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Systems telemetry profile header for Jorge Baeza Díaz">
+  <title>Systems Telemetry Header</title>
+  <desc>Low-level C++, Algorithmics, and Defense Systems profile status for Granada, Spain.</desc>
+  <defs>
+    <clipPath id="panel-clip-dark">
+      <rect x="0.5" y="0.5" width="839" height="219" rx="10" ry="10"/>
+    </clipPath>
+    <clipPath id="radar-clip-dark">
+      <circle cx="0" cy="0" r="36"/>
+    </clipPath>
+    <linearGradient id="sweep-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.42"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .title-text {
+        font-size: 11px;
+        fill: #8b949e;
+        letter-spacing: 0.2px;
+      }
+      .pill-text {
+        font-size: 9.5px;
+        font-weight: 600;
+        fill: #3fb950;
+        letter-spacing: 0.5px;
+      }
+      .cmd {
+        font-size: 12.2px;
+        font-weight: 600;
+        fill: #e6edf3;
+      }
+      .line {
+        font-size: 11.4px;
+        fill: #e6edf3;
+      }
+      .muted {
+        fill: #8b949e;
+      }
+      .prompt {
+        fill: #58a6ff;
+        font-weight: 700;
+      }
+      .tag-ok {
+        fill: #3fb950;
+        font-weight: 700;
+      }
+      .tag-warn {
+        fill: #d29922;
+        font-weight: 700;
+      }
+      .tag-info {
+        fill: #58a6ff;
+        font-weight: 700;
+      }
+      .metric-key {
+        font-size: 10.2px;
+        fill: #8b949e;
+        letter-spacing: 0.4px;
+      }
+      .metric-val {
+        font-size: 10.2px;
+        font-weight: 700;
+        fill: #e6edf3;
+      }
+      .metric-ok {
+        fill: #3fb950;
+      }
+      .metric-alt {
+        fill: #58a6ff;
+      }
+      .radar-caption {
+        font-size: 8.8px;
+        fill: #8b949e;
+        letter-spacing: 1px;
+      }
+      .cursor {
+        fill: #3fb950;
+        animation: blink 1.05s steps(1, end) infinite;
+      }
+      .radar-sweep {
+        animation: sweep 5.5s linear infinite;
+      }
+      .radar-blip {
+        animation: blip 5.5s ease-in-out infinite;
+      }
+      .pulse-dot {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes sweep {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes blip {
+        0%, 12% { opacity: 0.2; }
+        22% { opacity: 1; }
+        45%, 100% { opacity: 0.18; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor,
+        .radar-sweep,
+        .radar-blip,
+        .pulse-dot {
+          animation: none !important;
+        }
+        .cursor { opacity: 1; }
+        .radar-blip { opacity: 0.75; }
+        .pulse-dot { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panel-clip-dark)">
+    <!-- Background -->
+    <rect x="0" y="0" width="840" height="220" fill="#0d1117"/>
+
+    <!-- Terminal header bar -->
+    <rect x="0" y="0" width="840" height="32" fill="#161b22"/>
+    <line x1="0" y1="32" x2="840" y2="32" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Window control dots -->
+    <circle cx="18" cy="16" r="4.5" fill="#ff5f56" opacity="0.85"/>
+    <circle cx="33" cy="16" r="4.5" fill="#ffbd2e" opacity="0.85"/>
+    <circle cx="48" cy="16" r="4.5" fill="#27c93f" opacity="0.85"/>
+
+    <!-- Header title -->
+    <text x="68" y="20" class="mono title-text">jorgebd@ugr-systems: ~/profile --telemetry</text>
+
+    <!-- Status pill -->
+    <rect x="716" y="7" width="108" height="18" rx="9" ry="9" fill="rgba(63, 185, 80, 0.12)" stroke="rgba(63, 185, 80, 0.35)" stroke-width="1"/>
+    <circle cx="728" cy="16" r="2.8" fill="#3fb950" class="pulse-dot"/>
+    <text x="736" y="19.5" class="mono pill-text">SYS: NOMINAL</text>
+
+    <!-- Left column: Terminal diagnostics -->
+    <g transform="translate(26, 62)" class="mono">
+      <text x="0" y="0" class="cmd">
+        <tspan class="prompt">$</tspan>
+        <tspan> ./whoami --target=low-level</tspan>
+      </text>
+      <rect x="220" y="-10" width="7.5" height="13" rx="1" class="cursor"/>
+
+      <text x="0" y="34" class="line">
+        <tspan class="tag-ok">[OK]</tspan>
+        <tspan xml:space="preserve">  C++ / Systems core loaded (RAII &gt; raw pointers)</tspan>
+      </text>
+
+      <text x="0" y="61" class="line">
+        <tspan class="tag-ok">[OK]</tspan>
+        <tspan xml:space="preserve">  Focus: Low-level C++, Algorithmics &amp; Defense Systems</tspan>
+      </text>
+
+      <text x="0" y="88" class="line">
+        <tspan class="tag-warn">[WARN]</tspan>
+        <tspan xml:space="preserve"> Brain running in -O0 during UGR exam season</tspan>
+      </text>
+
+      <text x="0" y="115" class="line">
+        <tspan class="tag-info">[INFO]</tspan>
+        <tspan xml:space="preserve"> Granada telemetry: </tspan>
+        <tspan fill="#3fb950" font-weight="600">5°C</tspan>
+        <tspan class="muted"> · </tspan>
+        <tspan>Clear</tspan>
+        <tspan class="muted"> | Last push: </tspan>
+        <tspan fill="#58a6ff" font-weight="600">recent</tspan>
+      </text>
+
+      <line x1="0" y1="133" x2="556" y2="133" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+      <text x="0" y="147" class="title-text" font-size="9.5">
+        <tspan>*within statistically acceptable margins</tspan>
+      </text>
+    </g>
+
+    <!-- Vertical divider -->
+    <line x1="612" y1="46" x2="612" y2="202" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Right column: Mini-radar & telemetry indicators -->
+    <g transform="translate(726, 86)">
+      <circle cx="0" cy="0" r="36" fill="#0b1512" stroke="#238636" stroke-width="1" opacity="0.9"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#30363d" stroke-width="0.9" stroke-dasharray="2 3"/>
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#30363d" stroke-width="0.9"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#30363d" stroke-width="0.8"/>
+      <line x1="0" y1="-36" x2="0" y2="36" stroke="#30363d" stroke-width="0.8"/>
+
+      <!-- Radar sweep rotated around (0, 0) -->
+      <g clip-path="url(#radar-clip-dark)">
+        <g class="radar-sweep">
+          <path d="M 0 0 L 0 -36 A 36 36 0 0 1 31.18 -18 Z" fill="url(#sweep-grad-dark)"/>
+          <line x1="0" y1="0" x2="31.18" y2="-18" stroke="#3fb950" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- Subtle target blip -->
+      <circle cx="15" cy="-14" r="2.4" fill="#3fb950" class="radar-blip"/>
+      <circle cx="0" cy="0" r="2" fill="#3fb950"/>
+    </g>
+
+    <text x="726" y="136" text-anchor="middle" class="mono radar-caption">SIGNAL SWEEP</text>
+
+    <!-- 3 micro-indicators -->
+    <g transform="translate(636, 158)" class="mono">
+      <text x="0" y="0" class="metric-key">SEGFAULTS:</text>
+      <text x="180" y="0" text-anchor="end" class="metric-val metric-ok">0*</text>
+
+      <text x="0" y="19" class="metric-key">UB_RISK:</text>
+      <text x="180" y="19" text-anchor="end" class="metric-val metric-ok">LOW</text>
+
+      <text x="0" y="38" class="metric-key">COFFEE_BUF:</text>
+      <text x="180" y="38" text-anchor="end" class="metric-val metric-alt">84%</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="839" height="219" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

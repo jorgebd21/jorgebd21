@@ -1,8 +1,16 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/scene-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/scene-light.svg" />
+  <img alt="Jorge Baeza Díaz — Low-level C++ &amp; Systems Telemetry" src="./assets/scene-dark.svg" width="840" />
+</picture>
+
+<br><br>
+
 # Hi, I'm Jorge Baeza Díaz 👋
 
-**Computer Engineering Student at UGR | Algorithmics & Software Development**
+**Computer Engineering Student at UGR | Low-level C++, Algorithmics &amp; Defense Systems**
 
 [![Location](https://img.shields.io/badge/Location-Granada%2C_Spain-D14836?style=for-the-badge&logo=google-maps&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-baezadiazjorge2112%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baezadiazjorge2112@gmail.com)
@@ -12,26 +20,26 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-As a Computer Engineering student at the University of Granada (UGR), I start from a core premise: **any complex problem can be broken down into small, easily solvable tasks.** This mindset defines both my personal and professional approach to coding. 
+As a Computer Engineering student at the University of Granada (UGR), I start from a core premise: **any complex problem can be decomposed into small, deterministic, verifiable tasks.** That mindset shapes how I design software—from algorithmic analysis down to memory layout and execution cost.
 
-My vision of Computer Science goes beyond just writing functional code; I strive to provide the best possible solution to any challenge, from the initial logic design to the final implementation. I am always looking for challenges that push my limits and make me question the *"it's always been done this way"* mentality.
+My focus is shifting toward **low-level C++, systems programming, and defense-oriented engineering**, where predictability, performance, and clean abstractions (RAII over raw pointers, zero surprises in production) matter as much as correctness. I enjoy challenging the *"it's always been done this way"* mentality whenever a sharper, simpler solution exists.
 
 * 🎓 **Currently studying:** Computer Engineering at UGR.
-* 💡 **Interests:** Software Architecture, Artificial Intelligence, and Quantum Computing.
-* 🏆 **Competitive spirit:** Active participant in algorithmic challenges (AdaByron) and robotics (3x First LEGO League).
+* 🎯 **Core interests:** Low-level C++, Systems Architecture, Defense Systems, Algorithmics, AI &amp; Quantum Computing.
+* 🏆 **Competitive spirit:** Active participant in algorithmic contests (AdaByron) and robotics (3x First LEGO League).
 
 ---
 
-## 💻 Tech Stack & Tools
+## Tech Stack &amp; Tools
 
-*Here is the core stack I use to build scalable solutions and solve algorithmic problems:*
+*Core stack for systems-level programming, reliable tooling, and algorithmic problem-solving:*
 
 <div align="center">
-  
+
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,bash,linux,git,github&perline=8" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,bash,linux,git,github&perline=8" alt="Tech Stack Icons" />
   </a>
 
 </div>
@@ -40,15 +48,15 @@ My vision of Computer Science goes beyond just writing functional code; I strive
 
 * **Core Languages:** C, C++, Java, Python.
 * **Database Management:** SQL, Oracle SQL Developer, Relational Schema Design.
-* **Systems & Ops:** GNU/Linux, Bash Scripting, Virtual Machines (VMs), Git version control.
+* **Systems &amp; Ops:** GNU/Linux, Bash Scripting, Virtual Machines (VMs), Git version control.
 
 ---
 
-## ⚡ Philosophy & Workflow
+## Philosophy &amp; Workflow
 
-> *"Technology and learning drive me to grow and add value to every project."*
+> *"Understand the machine, respect the invariants, and leave the codebase cleaner than you found it."*
 
-Throughout my academic and competitive journey, I have developed a strong foundation in **Data Structures and Algorithms (Big O Notation)**, Object-Oriented Programming (OOP), and agile teamwork under pressure.
+Throughout my academic and competitive journey, I have built a strong foundation in **Data Structures and Algorithms (Big O Notation)**, Object-Oriented Programming (OOP), and disciplined teamwork under pressure.
 
 ---
 
