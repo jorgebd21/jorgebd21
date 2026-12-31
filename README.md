@@ -1,9 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/scene-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/scene-light.svg" />
-  <img alt="Jorge Baeza Díaz — Low-level C++ &amp; Systems Telemetry" src="./assets/scene-dark.svg" width="840" />
+  <source media="(prefers-color-scheme: dark)" srcset="./scene-dark.svg">
+  <img alt="Terminal minimalista con estado de compilación personal" src="./scene-light.svg" width="100%">
 </picture>
 
 <br><br>
